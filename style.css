@@ -1,0 +1,67 @@
+.redD,
+.blueD,
+.grenD,
+.yellowD {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+.redD{
+    background-color: red;
+}
+.blueD {
+    background-color: blue;
+}
+.grenD {
+    background-color: green;
+}
+.yellowD {
+    background-color: yellow;
+}
+#redD {
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 300px;
+}
+
+
+#blueD {
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+}
+
+#grenD {
+    margin: auto;
+    display: block;
+}
+
+#div1 {
+    margin: 40px;
+}
+
+#div2 {
+    margin: 20px 60px
+}
+#div3 {
+    margin: 10px 50px 30px;
+}
+#div4 {
+    margin: 5px 20px 10px 40px;
+}
+
+#negative-margin {
+  width: 300px;
+  height: 100px;
+  background-color: salmon;
+  margin-top: -30px;
+  border: 1px solid #000;
+}
+
+#centered {
+  width: 300px;
+  height: 100px;
+  background-color: lightgreen;
+  margin: auto;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Zadanie 1 — podstawowe marginesy</h1>
+            <ul>
+                <li>
+                    umieścisz trzy divy o różnych kolorach tła (np. czerwony, niebieski, zielony),
+                </li>
+                <li>
+                    dla każdego ustawisz różne marginesy za pomocą właściwości margin-top, margin-right, margin-bottom, margin-left.
+                </li>
+            </ul>
+            <div id="redD" class="redD"></div>
+            <div id="blueD" class="blueD"></div>
+            <div id="grenD" class="grenD"></div>
+            <p>położenie każdego bloku zmieniło się po innemu</p>
+            <p>jeśli dla jednego z divów ustawisz margin-left: auto; margin-right: auto;, to będzie wyśrodkowany(zielony div)</p>
+        </section>
+        <hr>
+
+        <section>
+            <h1>Zadanie 2 — skrócona notacja marginesów</h1>
+            <p>Utwórz cztery prostokątne divy (np. 200×100 px) i zastosuj różne skrócone zapisy:</p>
+            <ul>
+                <li>
+                    margin: 40px;
+                </li>
+                <li>
+                    margin: 20px 60px;
+                </li>
+                <li>
+                    margin: 10px 50px 30px;
+                </li>
+                <li>
+                    margin: 5px 20px 10px 40px;
+                </li>
+            </ul>
+
+            <div id="div1" class="redD"></div>
+            <div id="div2" class="blueD"></div>
+            <div id="div3" class="grenD"></div>
+            <div id="div4" class="yellowD"></div>
+            <p>Im więcej wartości, tym bardziej szczegółowo określane są marginesy, skrconą notacje stosujemy gdy chcesz szybko ustawić marginesy dla wielu stron jednocześnie, zwiększając czytelność i skracając kod.</p>
+        </section>
+        <hr>
+
+        <section>
+            <h1>Zadanie 3 — marginesy ujemne</h1>
+            <div id="negative-margin">margin-top: -30px;</div>
+            <p><b>Co się stało z położeniem elementu po ustawieniu marginesu ujemnego? </b>
+                Element przesunął się w górę o 30 pikseli, nachodząc na poprzedni element lub przestrzeń nad sobą.</p>
+                <p><b>Jakie mogą być konsekwencje używania ujemnych marginesów w praktyce?
+                </b> Mogą powodować nachodzenie elementów, zaburzenia układu, trudniejsze debugowanie i niespodziewane błędy w responsywnym designie.</p>
+        </section>
+        <hr>
+
+        <section>
+            <h1>Zadanie 4 — centrowanie elementu</h1>
+            <div id="centered">margin: auto;</div>
+            <p><b>Dlaczego element się wyśrodkował?</b>
+            Bo marginesy poziome (margin-left i margin-right) automatycznie wypełniły dostępną przestrzeń po bokach.</p>
+            <p><b>Jakie warunki muszą być spełnione, aby centrowanie margin: auto; działało?
+            </b> Elusi mieć ustaloną szerokość i znajdować się w bloku o kontekście blokowym (np. div, section itp.).</p>
+        </section>
+        <hr>
+    </main>
+</body>
+</html>
